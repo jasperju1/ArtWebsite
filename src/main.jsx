@@ -14,6 +14,10 @@ import App from './App.jsx'
 import MagazinePage from './MagazinePage.jsx'
 import NewsTicker from './components/NewsTicker.jsx'
 import MagSubpage from './MagSubpage.jsx'
+import PodcastPage from './PodcastPage.jsx'
+import AuthorPage from './AuthorPage.jsx'
+import LousePage from './LousePage.jsx'
+import PodSubPage from './PodSubPage.jsx'
 
 function Home() {
   return (
@@ -37,6 +41,10 @@ createRoot(document.getElementById('root')).render(
         <Route path="/" element={<Home />} />
         <Route path="/second" element={<MagazinePage />} />
         <Route path="/third" element={<MagSubpage />} />
+        <Route path="/fourth" element={<PodcastPage />} />
+        <Route path='/fifth' element={<AuthorPage />} />
+        <Route path='/sixth' element={<LousePage />} />
+        <Route path='/seventh' element={<PodSubPage />} />
       </Routes>
     </BrowserRouter>
   </StrictMode>,

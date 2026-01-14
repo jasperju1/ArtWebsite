@@ -82,7 +82,7 @@ export default function FooterCard() {
           <a className='font-light text-white text-lg mr-90' href="">Art</a>
         </div>
         <div>
-          <a className='font-light text-white text-lg' href="">Magazine</a>
+          <a className='font-light text-white text-lg' href="/third">Magazine</a>
         </div>
         <div>
           <a className='font-light text-white text-lg' href="">Styleguide</a>
@@ -91,7 +91,7 @@ export default function FooterCard() {
           <a className='font-light text-white text-lg' href="">Design</a>
         </div>
         <div>
-          <a className='font-light text-white text-lg' href="">Podcast</a>
+          <a className='font-light text-white text-lg' href="/fourth">Podcast</a>
         </div>
         <div>
           <a className='font-light text-white text-lg' href="">Licensing</a>
@@ -100,7 +100,7 @@ export default function FooterCard() {
           <a className='font-light text-white text-lg' href="">Architecture</a>
         </div>
         <div>
-          <a className='font-light text-white text-lg' href="">Authors</a>
+          <a className='font-light text-white text-lg' href="/fifth">Authors</a>
         </div>
         <div>
           <a className='font-light text-white text-lg' href="">Changelog</a>

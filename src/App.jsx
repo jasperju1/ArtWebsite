@@ -13,8 +13,8 @@ function App() {
         <div className='flex flex-row gap-5 items-center'>
           <div className='flex gap-5 text-xl font-normal'>
           <Link to='/second'>Magazine</Link>
-          <a href="">Authors</a>
-          <a href="">Podcast</a>
+          <Link to='/fifth'>Authors</Link>
+          <Link to='/fourth'>Podcast</Link>
           </div>
           <div className='border-b-1 w-4'></div>
           <div className='flex flex-row gap-3'>
